@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 7,
-  "notes": "Le montant du credit tient desormais sur une seule ligne a l'impression.",
+  "versionName": "1.0.7",
+  "versionCode": 8,
+  "notes": "Impression et export Excel (CSV) de la liste des credits clients.",
   "apk": {
-    "bralima": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.6/app-bralima-release.apk",
-    "bracongo": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.6/app-bracongo-release.apk"
+    "bralima": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.7/app-bralima-release.apk",
+    "bracongo": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.7/app-bracongo-release.apk"
   }
 }
