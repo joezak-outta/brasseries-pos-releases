@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.7",
-  "versionCode": 8,
-  "notes": "Impression et export Excel (CSV) de la liste des credits clients.",
+  "versionName": "1.0.8",
+  "versionCode": 9,
+  "notes": "Credits separes par compagnie (Bralima / Bracongo) : filtre, sous-totaux, impression et export Excel par compagnie.",
   "apk": {
-    "bralima": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.7/app-bralima-release.apk",
-    "bracongo": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.7/app-bracongo-release.apk"
+    "bralima": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.8/app-bralima-release.apk",
+    "bracongo": "https://github.com/joezak-outta/brasseries-pos-releases/releases/download/mobile-v1.0.8/app-bracongo-release.apk"
   }
 }
